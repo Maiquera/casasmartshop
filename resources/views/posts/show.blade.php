@@ -85,11 +85,11 @@
                                     prose-figcaption:hidden
                                     prose-figure:my-0
 
-                                    prose-table:table-layout-fixed 
+                                    {{-- prose-table:table-layout-fixed 
                                     prose-table:w-full 
                                     prose-table:overflow-x-auto
                                     prose-table:border-collapse
-                                    prose-table:border prose-table:border-gray-200 prose-table:bg-white
+                                    prose-table:border prose-table:border-gray-200 prose-table:bg-white --}}
                                     prose-hr:my-4
                                     prose-th:px-1 prose-th:py-1 prose-th:text-left prose-th:text-xs prose-th:font-semibold prose-th:text-gray-700 prose-th:whitespace-nowrap
                                     prose-td:px-1 prose-td:py-1 prose-td:text-left prose-td:text-xs prose-td:text-gray-700 prose-td:whitespace-nowrap

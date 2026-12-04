@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Casa Smart Shop - Seu Guia de Casa Inteligente')</title>
     <meta name="description" content="@yield('meta_description', 'Encontre os melhores guias, análises e dispositivos para transformar sua casa em uma Smart Home.')">
-    <link rel="icon" type="image/png" href="{{ asset('images/icon_final.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('public/images/icon_final.png') }}">
     <link rel="canonical" href="{{ url()->current() }}">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="@yield('og_type', 'website')">
@@ -54,6 +54,22 @@
     {{-- Mobile --}}
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
     @stack('schema')
+
+    <style>
+        .prose table {
+            display: block;
+            text-align: center;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .prose th,
+        .prose td {
+        white-space: normal; /* libera a quebra de linha para caber no desktop */
+        word-break: break-word;
+        }
+    </style>
 </head>
 
 <body class="bg-blue-100 text-slate-800 antialiased flex flex-col min-h-screen">
