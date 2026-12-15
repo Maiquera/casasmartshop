@@ -83,7 +83,14 @@ class PostResource extends Resource
                                 ->schema([
                                     TiptapEditor::make('content')
                                         ->label('Conteúdo')
-                                        ->required(),
+                                        ->required()
+                                        ->acceptedFileTypes([
+                                            'image/jpeg',
+                                            'image/png',
+                                            'image/webp',
+                                            'image/gif',
+                                        ])
+                                        ->maxFileSize(5120)
                                 ]),
 
                             Forms\Components\Builder\Block::make('affiliate_product')
