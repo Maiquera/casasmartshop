@@ -28,7 +28,7 @@ class PostResource extends Resource
     
         return $form
             ->schema([
-                Forms\Components\Card::make()->schema([
+                Forms\Components\Section::make()->schema([
                     Forms\Components\Select::make('category_id')
                         ->relationship('category', 'name')
                         ->required()
@@ -68,6 +68,8 @@ class PostResource extends Resource
 
                     Forms\Components\FileUpload::make('image')
                         ->image()
+                        ->disk('public')
+                        ->visibility('public')
                         ->directory('posts')
                         ->label('Imagem de Capa')
                         ->imageEditor()
@@ -149,7 +151,7 @@ class PostResource extends Resource
                     ->sortable()
                     ->label('Categoria'),
 
-                Tables\Columns\BadgeColumn::make('status')
+                TextColumn::make('status')->badge()
                     ->colors([
                         'warning' => 'draft',
                         'success' => 'published',
