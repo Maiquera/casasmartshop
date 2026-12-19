@@ -82,7 +82,7 @@
                                     prose-hr:my-4
                                     prose-th:px-1 prose-th:py-1 prose-th:text-left prose-th:text-xs prose-th:font-semibold prose-th:text-gray-700 prose-th:whitespace-nowrap
                                     prose-td:px-1 prose-td:py-1 prose-td:text-left prose-td:text-xs prose-td:text-gray-700 prose-td:whitespace-nowrap">
-                                    {!! $block['data']['content'] ?? '' !!}
+                                    {!! $block['data']['tiptapcontent'] ?? $block['data']['content'] ?? '' !!}
                                 </div>
                             @elseif(($block['type'] ?? null) === 'affiliate_product')
                                 <x-affiliate-card

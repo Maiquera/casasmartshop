@@ -83,7 +83,7 @@ class PostResource extends Resource
                                 ->label('Texto (Rich Text)')
                                 ->icon('heroicon-o-document-text')
                                 ->schema([
-                                    TiptapEditor::make('content')
+                                    TiptapEditor::make('tiptapcontent')
                                         ->label('Conteúdo')
                                         ->required()
                                         ->acceptedFileTypes([
